@@ -7,7 +7,7 @@ export function Layout() {
     <>
       <Header />
 
-      <main className="site-main">
+      <main className="container">
         <Outlet />
       </main>
 
