@@ -3,7 +3,7 @@ import { Link } from "react-router";
 export function HeroSection() {
   return (
     <section className="hero">
-      <div className="container hero-inner">
+      <div className="hero-inner">
         <div className="hero-content">
           <p className="hero-subtitle">Velkomin á Nordic Bites</p>
 
